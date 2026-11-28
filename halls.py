@@ -45,4 +45,4 @@ def find_hall(halls, hall_id):
 for hall in halls:
 if hall["id"] == hall_id:
 return hall
-return None 
+return None  
