@@ -46,3 +46,5 @@ for hall in halls:
 if hall["id"] == hall_id:
 return hall
 return None
+
+
