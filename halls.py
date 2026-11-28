@@ -1,3 +1,4 @@
+cat << 'EOF' > halls.py
 def create_seats(rows, cols):
     seats = []
     for r in range(1, rows + 1):
@@ -51,3 +52,5 @@ def find_hall(halls, hall_id):
         if hall["id"] == hall_id:
             return hall
     return None
+EOF
+python3 main.py
