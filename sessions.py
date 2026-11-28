@@ -68,5 +68,5 @@ def find_session(sessions, session_id):
     for s in sessions:
         if s["id"] == session_id:
             return s
-    return None
+    return None    
    
