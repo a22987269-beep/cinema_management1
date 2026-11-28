@@ -98,4 +98,4 @@ def list_bookings(bookings):
 
     print("\n--- Брондолгон билеттер ---")
     for b in bookings:
-        print(f"Брон ID: {b['id']} | Сеанс ID: {b['session_id']} | Кардар: {b['customer']} | Орун: {b['seat']} | Баасы: {b['price']}")   
+        print(f"Брон ID: {b['id']} | Сеанс ID: {b['session_id']} | Кардар: {b['customer']} | Орун: {b['seat']} | Баасы: {b['price']}")     
