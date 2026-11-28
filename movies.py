@@ -61,4 +61,4 @@ def delete_movie(movies):
         movies.remove(movie)
         print(f"'{movie['title']}' өчүрүлдү.")
     else:
-        print("Мындай ID менен тасма табылган жок.")
+        print("Мындай ID менен тасма табылган жок.") 
